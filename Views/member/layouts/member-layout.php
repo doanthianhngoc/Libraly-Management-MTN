@@ -22,36 +22,12 @@ $pageTitle = $pageTitle ?? 'Home';
 
 // Danh sách điều hướng Member
 $navItems = [
-    [
-        'name' => 'Home',
-        'icon' => '⌂',
-        'url' => BASE_URL . 'index.php?route=member/home'
-    ],
-    [
-        'name' => 'Browse Books',
-        'icon' => '▤',
-        'url' => BASE_URL . 'index.php?route=member/books'
-    ],
-    [
-        'name' => 'My Borrow Requests',
-        'icon' => '▣',
-        'url' => BASE_URL . 'index.php?route=member/borrow-requests'
-    ],
-    [
-        'name' => 'Currently Borrowed',
-        'icon' => '▤',
-        'url' => BASE_URL . 'index.php?route=member/currently-borrowed'
-    ],
-    [
-        'name' => 'Borrowing History',
-        'icon' => '◷',
-        'url' => BASE_URL . 'index.php?route=member/borrowing-history'
-    ],
-    [
-        'name' => 'My Account',
-        'icon' => '♙',
-        'url' => BASE_URL . 'index.php?route=member/profile'
-    ]
+    ['name' => 'Home', 'icon' => '⌂', 'url' => BASE_URL . 'index.php?page=member-home'],
+    ['name' => 'Browse Books', 'icon' => '▤', 'url' => BASE_URL . 'index.php?page=member-books'],
+    ['name' => 'My Borrow Requests', 'icon' => '▣', 'url' => BASE_URL . 'index.php?page=member-borrow-requests'],
+    ['name' => 'Currently Borrowed', 'icon' => '▤', 'url' => BASE_URL . 'index.php?page=member-currently-borrowed'],
+    ['name' => 'Borrowing History', 'icon' => '◷', 'url' => BASE_URL . 'index.php?page=member-borrowing-history'],
+    ['name' => 'My Account', 'icon' => '♙', 'url' => BASE_URL . 'index.php?page=member-profile']
 ];
 
 ?>

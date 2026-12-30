@@ -18,46 +18,14 @@ $initials = strtoupper(mb_substr(trim($userName), 0, 1, 'UTF-8'));
 
 // Danh sách chức năng điều hướng
 $navItems = [
-    [
-        'name' => 'Dashboard',
-        'icon' => '▦',
-        'url' => BASE_URL . 'index.php?route=staff/dashboard'
-    ],
-    [
-        'name' => 'Books',
-        'icon' => '▤',
-        'url' => BASE_URL . 'index.php?route=staff/books'
-    ],
-    [
-        'name' => 'Book Copies',
-        'icon' => '▱',
-        'url' => BASE_URL . 'index.php?route=staff/book-copies'
-    ],
-    [
-        'name' => 'Members',
-        'icon' => '♙',
-        'url' => BASE_URL . 'index.php?route=staff/members'
-    ],
-    [
-        'name' => 'Borrow Requests',
-        'icon' => '▣',
-        'url' => BASE_URL . 'index.php?route=staff/borrow-requests'
-    ],
-    [
-        'name' => 'Borrow Transactions',
-        'icon' => '⇄',
-        'url' => BASE_URL . 'index.php?route=staff/borrow-transactions'
-    ],
-    [
-        'name' => 'Statistics',
-        'icon' => '▥',
-        'url' => BASE_URL . 'index.php?route=staff/statistics'
-    ],
-    [
-        'name' => 'Staff Accounts',
-        'icon' => '♙',
-        'url' => BASE_URL . 'index.php?route=staff/accounts'
-    ]
+    ['name' => 'Dashboard', 'icon' => '▦', 'url' => BASE_URL . 'index.php?page=staff-dashboard'],
+    ['name' => 'Books', 'icon' => '▤', 'url' => BASE_URL . 'index.php?page=staff-books'],
+    ['name' => 'Book Copies', 'icon' => '▱', 'url' => BASE_URL . 'index.php?page=staff-book-copies'],
+    ['name' => 'Members', 'icon' => '♙', 'url' => BASE_URL . 'index.php?page=staff-members'],
+    ['name' => 'Borrow Requests', 'icon' => '▣', 'url' => BASE_URL . 'index.php?page=staff-borrow-requests'],
+    ['name' => 'Borrow Transactions', 'icon' => '⇄', 'url' => BASE_URL . 'index.php?page=staff-borrow-transactions'],
+    ['name' => 'Statistics', 'icon' => '▥', 'url' => BASE_URL . 'index.php?page=staff-statistics'],
+    ['name' => 'Staff Accounts', 'icon' => '♙', 'url' => BASE_URL . 'index.php?page=staff-accounts']
 ];
 
 $pageTitle = $pageTitle ?? 'Dashboard';
